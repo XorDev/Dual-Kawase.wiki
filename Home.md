@@ -4,7 +4,7 @@ It excels at high-radius blurs because it iterates across multiple resolutions, 
 If there's enough interest, perhaps I'll revisit this issue.
 
 The blur is perfect for background blurring, bloom, soft shadows, and many other effects.
-## [Direct Download](https://github.com/XorDev/Dual-Kawase/archive/master.zip)
+## [Direct Download](https://github.com/XorDev/Dual-Kawase/archive/main.zip)
 
 ![Blur Demo](https://i.imgur.com/eHcY7uw.gif)
 
