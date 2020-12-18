@@ -6,7 +6,7 @@ If there's enough interest, perhaps I'll revisit this issue.
 The blur is perfect for background blurring, bloom, soft shadows, and many other effects.
 ## [Direct Download](https://github.com/XorDev/Dual-Kawase/archive/main.zip)
 
-![Blur Demo](https://i.imgur.com/eHcY7uw.gif)
+![Blur Demo](https://i.ibb.co/KLzrJ5v/Blur4.gif)
 
 Inspired by [Juju's Kawase](https://github.com/JujuAdams/Kawase) implementation, but with some differences (texture clamping, different downscaler, uses two surfaces).
 
